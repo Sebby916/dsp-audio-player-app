@@ -1,0 +1,21 @@
+DSP Audio Player
+Copyright (c) 2026 LAZZARO. All rights reserved.
+
+THE APP
+The compiled app (APK) is distributed free of charge. It may be
+downloaded, installed and used for free, and shared unmodified, but it
+may not be sold, modified, decompiled or redistributed under another name.
+
+The app is provided "as is", without warranty of any kind. In no event
+shall the copyright holder be liable for any claim, damages or other
+liability arising from the use of the app.
+
+SOURCE CODE
+The source code of the app is confidential and proprietary and is not
+published. No permission is granted to copy, modify, publish or
+distribute it, in whole or in part.
+
+THIRD-PARTY COMPONENTS
+The app includes open-source components under their own licences
+(Apache License 2.0, SIL Open Font License 1.1, MIT). They are listed,
+with the full licence texts, in the app (Settings > About > Licences).
