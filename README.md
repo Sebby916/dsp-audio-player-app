@@ -15,11 +15,15 @@ It plays your music files with a parametric equalizer and, with a USB DAC, can s
 
 - **Bit-perfect USB output** with its own USB Audio driver: the file reaches the DAC exactly as it is, at its own sample rate. **Native DSD** (DoP).
 - **DAC hardware volume** controlled with the phone's volume keys.
-- **Parametric equalizer** with 64-bit processing, and import of **AutoEq** profiles for your headphones.
+- **Parametric equalizer** with 64-bit processing: 10 bands for both channels plus 5 for each channel on its own,
+  an interactive graph (move the bands with your finger) and knobs for Hz, dB and Q; import of **AutoEq** profiles.
+  The graph always shows the real curve of the engine, checked by automatic tests at every build.
+- **Effects**: **Bass** (low shelf), **Tube** (the harmonics of a single-ended valve amplifier) and **Stage**
+  (crossfeed for headphones, or a wider stage). Automatic preamp so nothing clips. No loudness normalization.
 - **Library** by albums, tracks and folders, with covers; playlists (`.m3u`, `.m3u8`, `.pls`) that can be edited in the app.
 - **Bedtime mode**: the music fades out gently and stops at the time you choose. Background playback, on-screen volume bar.
 - **Diagnostics** to understand what your phone and DAC support.
-- Interface in **English** and **Italian**.
+- Interface in **English**, **Italian** and **Simplified Chinese**; **dark**, **light** or **automatic** theme.
 - Works on old devices too: **Android 7.0 or newer**, also on DAPs (digital audio players).
 
 ## How to install
@@ -60,7 +64,7 @@ DSP Audio Player is **free**: you can download, use and share it unmodified. It 
 redistributed under another name. The source code is not public. Full text: [LICENSE.txt](LICENSE.txt).
 
 The app includes open-source components (Apache License 2.0, SIL Open Font License 1.1, MIT), listed with their
-licenses in the app: *Settings → About → Licences*.
+licenses in the app: *Settings → About → Licenses*.
 
 ---
 
@@ -71,7 +75,7 @@ licenses in the app: *Settings → About → Licences*.
 
 **Niente internet:** l'app non ha il permesso di collegarsi a internet. Niente account, niente pubblicità, nessun dato raccolto.
 
-**Cosa fa:** uscita USB bit-perfect con un driver USB proprio, DSD nativo (DoP); volume hardware del DAC con i tasti del telefono; equalizzatore parametrico a 64 bit con import dei profili **AutoEq**; libreria per album, brani e cartelle con copertine; playlist modificabili; modalità nanna (la musica sfuma e si spegne all'ora scelta); diagnostica; interfaccia in italiano e inglese. Funziona da **Android 7.0** in su, anche sui DAP.
+**Cosa fa:** uscita USB bit-perfect con un driver USB proprio, DSD nativo (DoP); volume hardware del DAC con i tasti del telefono; equalizzatore parametrico a 64 bit (10 bande comuni + 5 per canale, grafico da toccare e manopole) con import dei profili **AutoEq**; effetti **Bass**, **Tube** (le armoniche di un amplificatore a valvole) e **Stage** (crossfeed o scena più ampia), senza normalizzazione del volume; libreria per album, brani e cartelle con copertine; playlist modificabili; modalità nanna (la musica sfuma e si spegne all'ora scelta); diagnostica; interfaccia in italiano, inglese e cinese semplificato, tema scuro, chiaro o automatico. Funziona da **Android 7.0** in su, anche sui DAP.
 
 **Come si installa:** scarica l'`.apk` da **[Releases](../../releases/latest)** sul telefono, aprilo, consenti l'installazione da questa fonte e premi **Installa**. Se Play Protect avvisa che l'app è sconosciuta: *Altri dettagli* → *Installa comunque*.
 Per aggiornare, installa la nuova versione sopra la vecchia: libreria, playlist e impostazioni restano.
