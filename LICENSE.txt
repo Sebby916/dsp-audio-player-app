@@ -1,5 +1,5 @@
 DSP Audio Player
-Copyright (c) 2026 LAZZARO. All rights reserved.
+Copyright (c) 2026 Sebby916. All rights reserved.
 
 THE APP
 The compiled app (APK) is distributed free of charge. It may be
