@@ -39,6 +39,12 @@ Plug the DAC in (USB-C, or an OTG adapter) and the app asks how to use it:
   DSD files go as DoP.
 - **Bit-perfect + Equalizer:** the app's own USB driver with your EQ and effects, and nothing else in between.
 
+In *Bit-perfect + Equalizer* there's also the **20 kHz filter** switch, under the menu (off at first). After your EQ it
+cuts cleanly everything above 20 kHz and raises the sample rate up to 8 times (352.8 or 384 kHz, as far as your DAC
+goes), so the DAC's own filters have almost nothing left to do. It also lowers the level by a fixed 3.5 dB: the wave
+between the samples can go over full scale, and many DACs clip it. It uses a bit more battery, and the sound is no
+longer bit-perfect (the *Engine* line says so).
+
 In the two bit-perfect modes the phone's volume keys move the DAC's own volume. **It starts low every time you plug
 the DAC in** (−50 dB, or the DAC's minimum): raise it with the keys.
 
@@ -154,6 +160,12 @@ Collega il DAC (USB-C, o con un adattatore OTG) e l'app ti chiede come usarlo:
   I file DSD passano come DoP.
 - **Bit-perfect + Equalizzatore:** il driver USB dell'app, con il tuo equalizzatore e i tuoi effetti, e niente altro
   in mezzo.
+
+In *Bit-perfect + Equalizzatore* c'è anche il tasto **Filtro 20 kHz**, sotto il menu (all'inizio spento). Dopo il tuo
+equalizzatore taglia di netto tutto quello che sta sopra i 20 kHz e alza la frequenza fino a 8 volte (352,8 o 384 kHz,
+fin dove arriva il tuo DAC), così ai filtri del DAC non resta quasi niente da fare. Abbassa anche il livello di 3,5 dB
+fissi: l'onda tra un campione e l'altro può superare il massimo, e molti DAC la tagliano. Consuma un po' più di
+batteria e il suono non è più bit-perfect (la riga *Motore* lo dice).
 
 Nelle due modalità bit-perfect i tasti del volume del telefono muovono il volume del DAC. **A ogni collegamento parte
 basso** (−50 dB, o il minimo del DAC): alzalo con i tasti.
