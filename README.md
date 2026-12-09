@@ -42,9 +42,8 @@ Plug the DAC in (USB-C, or an OTG adapter) and the app asks how to use it:
   DSD files go as DoP.
 - **Bit-perfect + Equalizer:** the app's own USB driver with your EQ and effects, and nothing else in between.
 
-Going back to *Normal* after bit-perfect, the music pauses for a few seconds while the DAC goes back to Android.
-Some phones don't notice that the DAC came back and stay silent: then unplug the DAC and plug it in again (the app
-stays in *Normal* without asking).
+Going back to *Normal* after bit-perfect, the app asks first: some phones don't notice that the DAC came back to
+Android and stay silent. Then unplug the DAC and plug it in again (the app stays in *Normal* without asking).
 
 In *Bit-perfect + Equalizer* there's also the **20 kHz filter** switch, under the menu (off at first). After your EQ it
 cuts cleanly everything above 20 kHz and raises the sample rate up to 8 times (352.8 or 384 kHz, as far as your DAC
@@ -171,9 +170,8 @@ Collega il DAC (USB-C, o con un adattatore OTG) e l'app ti chiede come usarlo:
 - **Bit-perfect + Equalizzatore:** il driver USB dell'app, con il tuo equalizzatore e i tuoi effetti, e niente altro
   in mezzo.
 
-Tornando in *Normale* dopo il bit-perfect, la musica si ferma qualche secondo mentre il DAC torna ad Android. Alcuni
-telefoni non si accorgono che il DAC è tornato e restano muti: in quel caso stacca e ricollega il DAC (l'app resta in
-*Normale* senza chiedere).
+Tornando in *Normale* dopo il bit-perfect, l'app prima chiede conferma: alcuni telefoni non si accorgono che il DAC è
+tornato ad Android e restano muti. In quel caso stacca e ricollega il DAC (l'app resta in *Normale* senza chiedere).
 
 In *Bit-perfect + Equalizzatore* c'è anche il tasto **Filtro 20 kHz**, sotto il menu (all'inizio spento). Dopo il tuo
 equalizzatore taglia di netto tutto quello che sta sopra i 20 kHz e alza la frequenza fino a 8 volte (352,8 o 384 kHz,
