@@ -25,7 +25,10 @@ To update, install the new version over the old one: library, playlists and sett
   folders, it never changes them. *Refresh* reads them again after you add new files.
 - **Library:** *Albums*, *Tracks* and *Playlists*, with search and album sorting (artist, title, year). Playlists
   (`.m3u`, `.m3u8`, `.pls`) in your folders show up by themselves. You can change them in the app (the file on the
-  phone stays as it is) or make new ones.
+  phone stays as it is) or make new ones. A folder without album tags, or made of single songs from many albums,
+  becomes a playlist named after the folder (*From folders*).
+- **Formats:** FLAC, ALAC, WAV, AIFF, WavPack, DSD (DSF/DFF), MP3, AAC, Ogg, Opus. Dolby files (Atmos, Digital Plus)
+  play only if the phone has a Dolby decoder.
 - **Player** and **Queue:** what's playing and what's coming next.
 
 ## With a USB DAC
@@ -146,7 +149,10 @@ Per aggiornare, installa la nuova versione sopra la vecchia: libreria, playlist 
   L'app legge soltanto quelle cartelle, non le modifica mai. *Aggiorna* le rilegge dopo che hai aggiunto file nuovi.
 - **Libreria:** *Album*, *Brani* e *Playlist*, con la ricerca e l'ordine degli album (artista, titolo, anno). Le
   playlist (`.m3u`, `.m3u8`, `.pls`) che hai nelle cartelle compaiono da sole. Puoi modificarle nell'app (il file sul
-  telefono resta com'è) o crearne di nuove.
+  telefono resta com'è) o crearne di nuove. Una cartella senza tag dell'album, o fatta di brani sparsi di tanti album,
+  diventa una playlist col nome della cartella (*Dalle cartelle*).
+- **Formati:** FLAC, ALAC, WAV, AIFF, WavPack, DSD (DSF/DFF), MP3, AAC, Ogg, Opus. I file Dolby (Atmos, Digital Plus)
+  suonano solo se il telefono ha il decoder Dolby.
 - **Lettore** e **Coda:** cosa sta suonando e cosa viene dopo.
 
 ## Con un DAC USB
