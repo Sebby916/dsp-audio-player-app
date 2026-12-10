@@ -70,7 +70,7 @@ the DAC is connected.
 
 ## Equalizer
 
-It's in *EQ and effects*, opened from the player (on a tablet or an open foldable it sits beside the player).
+It's in *EQ and effects*, opened from the player as a page of its own.
 
 - *DSP mode*: *Bypass* (off) or *Parametric equalizer*.
 - 10 bands for both channels, plus 5 for the left only and 5 for the right only (*Channel* menu), if one side needs
@@ -209,7 +209,7 @@ il DAC collegato.
 
 ## Equalizzatore
 
-È in *EQ ed effetti*, che si apre dal lettore (su tablet e pieghevole aperto sta accanto al lettore).
+È in *EQ ed effetti*, che si apre dal lettore come pagina a sé.
 
 - *Modalità DSP*: *Bypass* (spento) o *Equalizzatore parametrico*.
 - 10 bande per entrambi i canali, più 5 solo per il sinistro e 5 solo per il destro (menu *Canale*), se un lato ha
