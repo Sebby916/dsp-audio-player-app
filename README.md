@@ -26,14 +26,17 @@ To update, install the new version over the old one: library, playlists and sett
 - **Home:** *Albums*, *Tracks*, *Artists* and *Playlists*, and the albums you played lately. The gear opens the settings.
 - **Library:** *Albums*, *Tracks* and *Playlists*, with search and album sorting (artist, title, year). Playlists
   (`.m3u`, `.m3u8`, `.pls`) in your folders show up by themselves. You can change them in the app (the file on the
-  phone stays as it is) or make new ones. A folder without album tags, or made of single songs from many albums,
-  becomes a playlist named after the folder (*From folders*).
+  phone stays as it is) or make new ones. A folder of single songs from many albums, or without album tags that
+  doesn't look like an album (numbered tracks with a cover, one artist or a name like «Artist - Album»), becomes a
+  playlist named after the folder, with its cover (*From folders*). Folders named after a format (*FLAC*, *MP3 320*,
+  *DSD64*...) take the name of the folder around them.
 - **Formats:** FLAC, ALAC, WAV, AIFF, WavPack, DSD (DSF/DFF), MP3, AAC, Ogg, Opus. Dolby files (Atmos, Digital Plus)
   play only if the phone has a Dolby decoder. They play in 2 channels, with your EQ and effects like any
   other track. If the phone has its own Dolby, it turns on by itself
   with these tracks and your EQ keeps working.
 - **Player:** tap the bar at the bottom. Under the controls: the queue (what's coming next), *EQ and effects*, and (i)
-  *Signal and output* (the signal path, volume and peak, at the top of the EQ page; a tap opens and closes it). The background takes the cover's colours; you can turn this
+  *Signal and output* (just the details of the track, the engine and the DAC). The full *Signal and output*, with the
+  volume, the peak and the DAC mode, is at the top of the EQ page: a tap opens and closes it. The background takes the cover's colours; you can turn this
   off in *Settings → Interface*.
 
 ## With a USB DAC
@@ -62,7 +65,7 @@ the DAC in** (−50 dB, or the DAC's minimum): raise it with the keys.
 The *Engine* line under the cover tells you if the sound is really bit-perfect and, if not, why. For example, if the
 DAC doesn't take a track's sample rate, the app converts it and says so.
 
-You can change the mode at any time with the *USB DAC mode* menu in *Signal and output* (the player's (i) key), while
+You can change the mode at any time with the *USB DAC mode* menu in *Signal and output* (at the top of the EQ page), while
 the DAC is connected.
 
 ## Equalizer
@@ -161,14 +164,17 @@ Per aggiornare, installa la nuova versione sopra la vecchia: libreria, playlist 
   apre le impostazioni.
 - **Libreria:** *Album*, *Brani* e *Playlist*, con la ricerca e l'ordine degli album (artista, titolo, anno). Le
   playlist (`.m3u`, `.m3u8`, `.pls`) che hai nelle cartelle compaiono da sole. Puoi modificarle nell'app (il file sul
-  telefono resta com'è) o crearne di nuove. Una cartella senza tag dell'album, o fatta di brani sparsi di tanti album,
-  diventa una playlist col nome della cartella (*Dalle cartelle*).
+  telefono resta com'è) o crearne di nuove. Una cartella fatta di brani sparsi di tanti album, o senza tag dell'album e che
+  non sembra un album (brani numerati con una copertina, un solo artista o un nome tipo «Artista - Album»), diventa una
+  playlist col nome e la copertina della cartella (*Dalle cartelle*). Le cartelle col nome di un formato (*FLAC*,
+  *MP3 320*, *DSD64*...) prendono il nome della cartella che le contiene.
 - **Formati:** FLAC, ALAC, WAV, AIFF, WavPack, DSD (DSF/DFF), MP3, AAC, Ogg, Opus. I file Dolby (Atmos, Digital Plus)
   suonano solo se il telefono ha il decoder Dolby. Suonano a 2 canali, con il tuo EQ e i tuoi effetti come gli altri
   brani. Se il telefono ha il suo Dolby, si accende da solo con
   questi brani e il tuo EQ continua a funzionare.
 - **Lettore:** tocca la barra in basso. Sotto i comandi: la coda (cosa viene dopo), *EQ ed effetti* e (i) *Segnale e
-  uscita* (percorso del segnale, volume e picco, in cima alla pagina dell'EQ; un tocco la apre e la chiude). Lo sfondo prende i colori della copertina; si può spegnere in
+  uscita* (solo i dati di brano, motore e DAC). *Segnale e uscita* completo, con volume, picco e modalità del DAC, sta
+  in cima alla pagina dell'EQ: un tocco lo apre e lo chiude. Lo sfondo prende i colori della copertina; si può spegnere in
   *Impostazioni → Interfaccia*.
 
 ## Con un DAC USB
@@ -198,7 +204,7 @@ basso** (−50 dB, o il minimo del DAC): alzalo con i tasti.
 La riga *Motore* sotto la copertina ti dice se il suono è davvero bit-perfect e, se no, perché. Per esempio, se il
 DAC non accetta la frequenza di un brano, l'app la converte e lo scrive.
 
-Puoi cambiare modalità quando vuoi dal menu *Modalità DAC USB* in *Segnale e uscita* (il tasto (i) del lettore), con
+Puoi cambiare modalità quando vuoi dal menu *Modalità DAC USB* in *Segnale e uscita* (in cima alla pagina dell'EQ), con
 il DAC collegato.
 
 ## Equalizzatore
