@@ -23,6 +23,7 @@ To update, install the new version over the old one: library, playlists and sett
 
 - **Add your music:** *Settings → Music folders → + Add folder* (or *+ Single files*). The app only reads those
   folders, it never changes them. *Refresh* reads them again after you add new files.
+- **Home:** *Albums*, *Tracks*, *Artists* and *Playlists*, and the albums you played lately. The gear opens the settings.
 - **Library:** *Albums*, *Tracks* and *Playlists*, with search and album sorting (artist, title, year). Playlists
   (`.m3u`, `.m3u8`, `.pls`) in your folders show up by themselves. You can change them in the app (the file on the
   phone stays as it is) or make new ones. A folder without album tags, or made of single songs from many albums,
@@ -31,7 +32,9 @@ To update, install the new version over the old one: library, playlists and sett
   play only if the phone has a Dolby decoder. They play in 2 channels, with your EQ and effects like any
   other track. If the phone has its own Dolby, it turns on by itself
   with these tracks and your EQ keeps working.
-- **Player** and **Queue:** what's playing and what's coming next.
+- **Player:** tap the bar at the bottom. Under the controls: the queue (what's coming next), *EQ and effects*, and (i)
+  *Signal and output* (the signal path, volume and peak, at the top of the EQ page; a tap opens and closes it). The background takes the cover's colours; you can turn this
+  off in *Settings → Interface*.
 
 ## With a USB DAC
 
@@ -59,17 +62,19 @@ the DAC in** (−50 dB, or the DAC's minimum): raise it with the keys.
 The *Engine* line under the cover tells you if the sound is really bit-perfect and, if not, why. For example, if the
 DAC doesn't take a track's sample rate, the app converts it and says so.
 
-You can change the mode at any time with the *USB DAC mode* menu on the *Player* page, while the DAC is connected.
+You can change the mode at any time with the *USB DAC mode* menu in *Signal and output* (the player's (i) key), while
+the DAC is connected.
 
 ## Equalizer
 
-It's on the *Player* page.
+It's in *EQ and effects*, opened from the player (on a tablet or an open foldable it sits beside the player).
 
 - *DSP mode*: *Bypass* (off) or *Parametric equalizer*.
 - 10 bands for both channels, plus 5 for the left only and 5 for the right only (*Channel* menu), if one side needs
   its own correction.
 - On the graph: tap a dot to see its values, hold it to select it, then hold it again and drag it. Keep two fingers on the graph
-  and pinch to change the Q (how wide the band is). The knobs under the graph set Hz, dB and Q step by step.
+  and pinch to change the Q (how wide the band is). The knobs under the graph set Hz, dB and Q step by step:
+  turn them moving sideways (or hold one a moment first); a quick swipe up or down just scrolls the page.
   ↶ undoes the last change, the padlock locks the graph so you don't move it by mistake.
 - *Preamp*: lowers the level before the EQ so nothing clips. *Auto* does it by itself and learns from the real peaks
   of your music.
@@ -82,7 +87,7 @@ It's on the *Player* page.
 
 Three knobs. At 0 they are off and the sound is untouched. They are off in pure bit-perfect.
 
-- **Bass:** more bass in 3 steps (up to +8 dB). It lowers the rest instead of raising the bass, so nothing clips.
+- **Bass:** more bass in 3 steps (+4, +7, +10 dB), shaped like the Harman 2025 bass shelf (80 Hz). It lowers the rest instead of raising the bass, so nothing clips.
 - **Tube:** the soft harmonics of a single-ended valve amplifier, in 3 steps.
 - **Stage:** below 0 it's a crossfeed (each ear also hears a bit of the other channel: nice with headphones and with
   old records that put instruments hard left and right). Above 0 the stage gets wider.
@@ -94,8 +99,8 @@ out.
 
 - *Bedtime mode*: the music fades out and stops after 30 to 120 minutes.
 - At the end of an album or a playlist, go on with the next one.
-- Language (*ITA · ENG · 中文*), theme (dark, light, automatic), animations, touch vibration, how sensitive the EQ
-  graph is.
+- Language (*ITA · ENG · 中文*), theme (dark, light, automatic), player in the cover's colours, animations, touch
+  vibration, how sensitive the EQ graph is.
 
 ## Privacy
 
@@ -152,6 +157,8 @@ Per aggiornare, installa la nuova versione sopra la vecchia: libreria, playlist 
 
 - **Aggiungi la musica:** *Impostazioni → Cartelle della musica → + Aggiungi cartella* (oppure *+ File singoli*).
   L'app legge soltanto quelle cartelle, non le modifica mai. *Aggiorna* le rilegge dopo che hai aggiunto file nuovi.
+- **Schermata iniziale:** *Album*, *Brani*, *Artisti* e *Playlist*, e gli album ascoltati di recente. L'ingranaggio
+  apre le impostazioni.
 - **Libreria:** *Album*, *Brani* e *Playlist*, con la ricerca e l'ordine degli album (artista, titolo, anno). Le
   playlist (`.m3u`, `.m3u8`, `.pls`) che hai nelle cartelle compaiono da sole. Puoi modificarle nell'app (il file sul
   telefono resta com'è) o crearne di nuove. Una cartella senza tag dell'album, o fatta di brani sparsi di tanti album,
@@ -160,7 +167,9 @@ Per aggiornare, installa la nuova versione sopra la vecchia: libreria, playlist 
   suonano solo se il telefono ha il decoder Dolby. Suonano a 2 canali, con il tuo EQ e i tuoi effetti come gli altri
   brani. Se il telefono ha il suo Dolby, si accende da solo con
   questi brani e il tuo EQ continua a funzionare.
-- **Lettore** e **Coda:** cosa sta suonando e cosa viene dopo.
+- **Lettore:** tocca la barra in basso. Sotto i comandi: la coda (cosa viene dopo), *EQ ed effetti* e (i) *Segnale e
+  uscita* (percorso del segnale, volume e picco, in cima alla pagina dell'EQ; un tocco la apre e la chiude). Lo sfondo prende i colori della copertina; si può spegnere in
+  *Impostazioni → Interfaccia*.
 
 ## Con un DAC USB
 
@@ -189,11 +198,12 @@ basso** (−50 dB, o il minimo del DAC): alzalo con i tasti.
 La riga *Motore* sotto la copertina ti dice se il suono è davvero bit-perfect e, se no, perché. Per esempio, se il
 DAC non accetta la frequenza di un brano, l'app la converte e lo scrive.
 
-Puoi cambiare modalità quando vuoi dal menu *Modalità DAC USB* nella pagina *Lettore*, con il DAC collegato.
+Puoi cambiare modalità quando vuoi dal menu *Modalità DAC USB* in *Segnale e uscita* (il tasto (i) del lettore), con
+il DAC collegato.
 
 ## Equalizzatore
 
-È nella pagina *Lettore*.
+È in *EQ ed effetti*, che si apre dal lettore (su tablet e pieghevole aperto sta accanto al lettore).
 
 - *Modalità DSP*: *Bypass* (spento) o *Equalizzatore parametrico*.
 - 10 bande per entrambi i canali, più 5 solo per il sinistro e 5 solo per il destro (menu *Canale*), se un lato ha
@@ -201,7 +211,8 @@ Puoi cambiare modalità quando vuoi dal menu *Modalità DAC USB* nella pagina *L
 - Sul grafico: tocca un pallino per vederne i valori, tienilo premuto per selezionarlo, poi premilo di nuovo e
   trascinalo. Con due dita
   ferme sul grafico, allarga o stringi per cambiare il Q (quanto è larga la banda). Le manopole sotto il grafico
-  regolano Hz, dB e Q a scatti. ↶ annulla l'ultima modifica, il lucchetto blocca il grafico così non lo sposti per
+  regolano Hz, dB e Q a scatti:
+  girale muovendo il dito di lato (o tienile premute un attimo); un movimento veloce in su o in giù fa solo scorrere la pagina. ↶ annulla l'ultima modifica, il lucchetto blocca il grafico così non lo sposti per
   sbaglio.
 - *Preamplificazione*: abbassa il livello prima dell'equalizzatore, così niente satura. *Auto* lo fa da sola e
   impara dai picchi veri della tua musica.
@@ -215,7 +226,7 @@ Puoi cambiare modalità quando vuoi dal menu *Modalità DAC USB* nella pagina *L
 
 Tre manopole. A 0 sono spente e il suono resta intatto. In bit-perfect puro sono spente.
 
-- **Bass:** più bassi in 3 scatti (fino a +8 dB). Abbassa il resto invece di alzare i bassi, così niente satura.
+- **Bass:** più bassi in 3 scatti (+4, +7, +10 dB), con la forma dei bassi Harman 2025 (80 Hz). Abbassa il resto invece di alzare i bassi, così niente satura.
 - **Tube:** le armoniche morbide di un amplificatore a valvole single-ended, in 3 scatti.
 - **Stage:** sotto lo 0 è un crossfeed (ogni orecchio sente anche un po' dell'altro canale: utile in cuffia e con i
   dischi vecchi che mettono gli strumenti tutti a destra o tutti a sinistra). Sopra lo 0 la scena si allarga.
@@ -226,8 +237,8 @@ L'app non normalizza mai il volume: senti il disco com'è. L'unica eccezione è 
 
 - *Modalità nanna*: la musica sfuma e si ferma dopo 30–120 minuti.
 - Alla fine di un album o di una playlist, continua con il successivo.
-- Lingua (*ITA · ENG · 中文*), tema (scuro, chiaro, automatico), animazioni, vibrazione al tocco, sensibilità del
-  grafico dell'equalizzatore.
+- Lingua (*ITA · ENG · 中文*), tema (scuro, chiaro, automatico), lettore con i colori della copertina, animazioni,
+  vibrazione al tocco, sensibilità del grafico dell'equalizzatore.
 
 ## Privacy
 
