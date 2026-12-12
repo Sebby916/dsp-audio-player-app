@@ -47,7 +47,8 @@ Plug the DAC in (USB-C, or an OTG adapter) and the app asks how to use it:
   By default the app does the conversion itself with a high-quality converter; *Settings → Playback → Resampling*
   lets you leave it to Android.
 - **Pure bit-perfect:** the file reaches the DAC exactly as it is, at its own sample rate. EQ and effects are off.
-  DSD files go as DoP.
+  DSD files go as native DSD if your DAC supports it, otherwise as DoP. If the DAC takes neither (for example
+  DSD256 on a DAC that does DoP only up to DSD128), the app converts to PCM and tells you so.
 - **Bit-perfect + Equalizer:** the app's own USB driver with your EQ and effects, and nothing else in between.
 
 Going back to *Normal* after bit-perfect, the app asks first: some phones don't notice that the DAC came back to
@@ -185,7 +186,8 @@ Collega il DAC (USB-C, o con un adattatore OTG) e l'app ti chiede come usarlo:
   la frequenza di campionamento. Di base la conversione la fa l'app, con un convertitore di alta qualità;
   in *Impostazioni → Riproduzione → Ricampionamento* puoi lasciarla ad Android.
 - **Bit-perfect puro:** il file arriva al DAC identico, alla sua frequenza. Equalizzatore ed effetti sono spenti.
-  I file DSD passano come DoP.
+  I file DSD passano in DSD nativo se il tuo DAC lo supporta, altrimenti come DoP. Se il DAC non accetta né l'uno
+  né l'altro (per esempio il DSD256 su un DAC che in DoP arriva solo al DSD128), l'app lo converte in PCM e te lo dice.
 - **Bit-perfect + Equalizzatore:** il driver USB dell'app, con il tuo equalizzatore e i tuoi effetti, e niente altro
   in mezzo.
 
