@@ -60,8 +60,8 @@ goes), so the DAC's own filters have almost nothing left to do. It also lowers t
 between the samples can go over full scale, and many DACs clip it. It uses a bit more battery, and the sound is no
 longer bit-perfect (the *Engine* line says so).
 
-The same switch is also in *Settings → Playback*, and works in *Normal* too: phone speaker, headphone jack, USB DAC
-in *Normal*. There the rate can only go as high as Android's output allows (often 48 kHz on phones, higher on many
+The same switch works in *Normal* too, in the same place: phone speaker, headphone jack, USB DAC in *Normal*
+(without a DAC it sits under *Signal and output*, on the EQ page). There the rate can only go as high as Android's output allows (often 48 kHz on phones, higher on many
 music players). On Bluetooth it switches itself off: the headphones re-compress the sound anyway.
 
 In the two bit-perfect modes the phone's volume keys move the DAC's own volume. **It starts low every time you plug
@@ -204,8 +204,8 @@ fin dove arriva il tuo DAC), così ai filtri del DAC non resta quasi niente da f
 fissi: l'onda tra un campione e l'altro può superare il massimo, e molti DAC la tagliano. Consuma un po' più di
 batteria e il suono non è più bit-perfect (la riga *Motore* lo dice).
 
-Lo stesso interruttore c'è anche in *Impostazioni → Riproduzione* e funziona anche in *Normale*: altoparlante, jack
-cuffie, DAC USB in *Normale*. Lì la frequenza sale solo fin dove lo permette l'uscita di Android (spesso 48 kHz sui
+Lo stesso interruttore funziona anche in *Normale*, nello stesso posto: altoparlante, jack cuffie, DAC USB in
+*Normale* (senza DAC sta sotto *Segnale e uscita*, nella pagina EQ). Lì la frequenza sale solo fin dove lo permette l'uscita di Android (spesso 48 kHz sui
 telefoni, di più su molti lettori musicali). Col Bluetooth si spegne da solo: le cuffie ricomprimono comunque il suono.
 
 Nelle due modalità bit-perfect i tasti del volume del telefono muovono il volume del DAC. **A ogni collegamento parte
