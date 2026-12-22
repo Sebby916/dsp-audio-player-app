@@ -17,5 +17,5 @@ distribute it, in whole or in part.
 
 THIRD-PARTY COMPONENTS
 The app includes open-source components under their own licences
-(Apache License 2.0, SIL Open Font License 1.1, MIT). They are listed,
+(Apache License 2.0, SIL Open Font License 1.1, BSD 3-Clause). They are listed,
 with the full licence texts, in the app (Settings > About > Licences).
