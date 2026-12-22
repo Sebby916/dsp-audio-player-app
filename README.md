@@ -23,13 +23,14 @@ To update, install the new version over the old one: library, playlists and sett
 
 - **Add your music:** *Settings → Music folders → + Add folder* (or *+ Single files*). The app only reads those
   folders, it never changes them. *Refresh* reads them again after you add new files.
-- **Home:** *Albums*, *Tracks*, *Artists* and *Playlists*, and the albums you played lately. The gear opens the settings.
+- **Home:** *Albums*, *Tracks* and *Playlists*, and the albums you played lately. The gear opens the settings.
 - **Library:** *Albums*, *Tracks* and *Playlists*, with search and album sorting (artist, title, year). Playlists
   (`.m3u`, `.m3u8`, `.pls`) in your folders show up by themselves. You can change them in the app (the file on the
   phone stays as it is) or make new ones. A folder of single songs from many albums, or without album tags that
   doesn't look like an album (numbered tracks with a cover, one artist or a name like «Artist - Album»), becomes a
   playlist named after the folder, with its cover (*From folders*). Folders named after a format (*FLAC*, *MP3 320*,
   *DSD64*...) take the name of the folder around them.
+- **Play a track:** tap it. ⋮ beside it adds it to the queue or to a playlist.
 - **Formats:** FLAC, ALAC, WAV, AIFF, WavPack, DSD (DSF/DFF), MP3, AAC, Ogg, Opus. Dolby files (Atmos, Digital Plus)
   play only if the phone has a Dolby decoder. They play in 2 channels, with your EQ and effects like any
   other track. If the phone has its own Dolby, it turns on by itself
@@ -80,10 +81,12 @@ It's in *EQ and effects*, opened from the player as a page of its own.
 - *DSP mode*: *Bypass* (off) or *Parametric equalizer*.
 - 10 bands for both channels, plus 5 for the left only and 5 for the right only (*Channel* menu), if one side needs
   its own correction.
-- On the graph: tap a dot to see its values, hold it to select it, then hold it again and drag it. Keep two fingers on the graph
-  and pinch to change the Q (how wide the band is). The knobs under the graph set Hz, dB and Q step by step:
+- On the graph: tap a dot to see its values, hold it to select it and, without lifting the finger, drag it. Keep two fingers
+  on the graph and pinch to change the Q (how wide the band is). The knobs under the graph set Hz, dB and Q step by step:
   turn them moving sideways (or hold one a moment first); a quick swipe up or down just scrolls the page.
-  ↶ undoes the last change, the padlock locks the graph so you don't move it by mistake.
+  ↶ undoes the last change.
+- ↺ next to the band's filter resets that band (hold it). ↺ next to *Channel*, held for 3 seconds, resets the whole
+  equalizer: all the bands and the preamp. The effects stay as they are.
 - *Preamp*: lowers the level before the EQ so nothing clips. *Auto* does it by itself and learns from the real peaks
   of your music.
 - *A/B*: switches between with and without EQ at the same loudness, so you hear the EQ and not just "louder".
@@ -165,7 +168,7 @@ Per aggiornare, installa la nuova versione sopra la vecchia: libreria, playlist 
 
 - **Aggiungi la musica:** *Impostazioni → Cartelle della musica → + Aggiungi cartella* (oppure *+ File singoli*).
   L'app legge soltanto quelle cartelle, non le modifica mai. *Aggiorna* le rilegge dopo che hai aggiunto file nuovi.
-- **Schermata iniziale:** *Album*, *Brani*, *Artisti* e *Playlist*, e gli album ascoltati di recente. L'ingranaggio
+- **Schermata iniziale:** *Album*, *Brani* e *Playlist*, e gli album ascoltati di recente. L'ingranaggio
   apre le impostazioni.
 - **Libreria:** *Album*, *Brani* e *Playlist*, con la ricerca e l'ordine degli album (artista, titolo, anno). Le
   playlist (`.m3u`, `.m3u8`, `.pls`) che hai nelle cartelle compaiono da sole. Puoi modificarle nell'app (il file sul
@@ -173,6 +176,7 @@ Per aggiornare, installa la nuova versione sopra la vecchia: libreria, playlist 
   non sembra un album (brani numerati con una copertina, un solo artista o un nome tipo «Artista - Album»), diventa una
   playlist col nome e la copertina della cartella (*Dalle cartelle*). Le cartelle col nome di un formato (*FLAC*,
   *MP3 320*, *DSD64*...) prendono il nome della cartella che le contiene.
+- **Ascoltare un brano:** toccalo. I ⋮ accanto lo aggiungono alla coda o a una playlist.
 - **Formati:** FLAC, ALAC, WAV, AIFF, WavPack, DSD (DSF/DFF), MP3, AAC, Ogg, Opus. I file Dolby (Atmos, Digital Plus)
   suonano solo se il telefono ha il decoder Dolby. Suonano a 2 canali, con il tuo EQ e i tuoi effetti come gli altri
   brani. Se il telefono ha il suo Dolby, si accende da solo con
@@ -224,12 +228,12 @@ il DAC collegato.
 - *Modalità DSP*: *Bypass* (spento) o *Equalizzatore parametrico*.
 - 10 bande per entrambi i canali, più 5 solo per il sinistro e 5 solo per il destro (menu *Canale*), se un lato ha
   bisogno di una correzione sua.
-- Sul grafico: tocca un pallino per vederne i valori, tienilo premuto per selezionarlo, poi premilo di nuovo e
-  trascinalo. Con due dita
-  ferme sul grafico, allarga o stringi per cambiare il Q (quanto è larga la banda). Le manopole sotto il grafico
-  regolano Hz, dB e Q a scatti:
-  girale muovendo il dito di lato (o tienile premute un attimo); un movimento veloce in su o in giù fa solo scorrere la pagina. ↶ annulla l'ultima modifica, il lucchetto blocca il grafico così non lo sposti per
-  sbaglio.
+- Sul grafico: tocca un pallino per vederne i valori, tienilo premuto per selezionarlo e, senza staccare il dito,
+  trascinalo. Con due dita ferme sul grafico, allarga o stringi per cambiare il Q (quanto è larga la banda). Le manopole
+  sotto il grafico regolano Hz, dB e Q a scatti: girale muovendo il dito di lato (o tienile premute un attimo); un
+  movimento veloce in su o in giù fa solo scorrere la pagina. ↶ annulla l'ultima modifica.
+- ↺ accanto al filtro azzera quella banda (tienilo premuto). ↺ accanto a *Canale*, tenuto premuto 3 secondi, azzera
+  tutto l'equalizzatore: tutte le bande e il preamp. Gli effetti restano come sono.
 - *Preamplificazione*: abbassa il livello prima dell'equalizzatore, così niente satura. *Auto* lo fa da sola e
   impara dai picchi veri della tua musica.
 - *A/B*: passa da con a senza equalizzatore allo stesso volume percepito, così senti l'equalizzazione e non solo
